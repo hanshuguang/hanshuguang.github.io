@@ -172,7 +172,7 @@ p { margin: 0 0 1rem; }
 }
 .timeline li:last-child { border-bottom: 0; }
 .tl-when { font-family: var(--sans); font-size: .92rem; color: var(--ink-faint); line-height: 1.6; }
-.tl-what { color: var(--ink); font-size: 1.125rem; }
+.tl-what { color: var(--ink); font-size: 1.125rem; margin-left: auto; }
 .tl-org { display: flex; align-items: center; gap: 1.25rem; min-width: 0; }
 
 /* Official wordmarks are kept on a white plate so they stay legible in dark mode. */
